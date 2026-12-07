@@ -69,12 +69,12 @@
     "image": "https://maksim-personal.com/assets/picture1.png",
     "jobTitle": "Bras Droit du CEO",
     "birthDate": "2003",
-    "description": "E-Commerce & Digital Marketing Specialist based in Paris. MSc Digital Marketing at IESEG. Available from September 2026.",
+    "description": "E-Commerce & Digital Marketing Specialist based in Lille. MSc Digital Marketing at IESEG. Available from September 2026.",
     "email": "shmelevmaksim4studies@gmail.com",
     "telephone": "+33777101576",
     "address": {
       "@type": "PostalAddress",
-      "addressLocality": "Paris",
+      "addressLocality": "Lille",
       "addressCountry": "FR"
     },
     "worksFor": {
@@ -1119,6 +1119,15 @@ display: flex;
       opacity: 0.22;
     }
 
+    /* typereader card: wide 16:9 images */
+    .project-card .project-img.project-img--wide { aspect-ratio: 16 / 9; padding: 0; object-fit: cover; }
+    #project-typereader .project-body { min-width: 0; }  /* let the photo strip scroll instead of widening the card */
+    #strip-typereader .photo-card { flex: 0 0 256px; height: 144px; }
+    #strip-typereader .photo-card img { object-position: center; }
+    @media (max-width: 768px){
+      #strip-typereader .photo-card { flex: 0 0 200px; height: 113px; }
+    }
+
     /* Journey track */
     .journey-item { padding: 24px 30px; }
     .journey-track {
@@ -1450,7 +1459,7 @@ display: flex;
         <header>
             <h1 data-i18n="name">MAKSIM SHMELEV</h1>
             <div class="subtitle" data-i18n="subtitle">E-COMMERCE SPECIALIST & PRODUCT MANAGER</div>
-            <div class="contact-plain">shmelevmaksim4studies@gmail.com  *  +33 777 101 576  *  <a href="https://www.linkedin.com/in/maksim-shmelev/" target="_blank" rel="noopener">LinkedIn</a>  *  Bordeaux, Paris, EU</div>
+            <div class="contact-plain">shmelevmaksim4studies@gmail.com  *  +33 777 101 576  *  <a href="https://www.linkedin.com/in/maksim-shmelev/" target="_blank" rel="noopener">LinkedIn</a>  *  Lille / Strasbourg, France</div>
         </header>
 
         <div class="decorative-line"></div>
@@ -1507,16 +1516,22 @@ display: flex;
                         <div class="journey-sub" data-i18n="journey_3s">Master's</div>
                     </div>
                     <div class="journey-line"></div>
-                    <div class="journey-stop active">
+                    <div class="journey-stop">
                         <div class="journey-dot"></div>
                         <div class="journey-city" data-i18n="journey_4">Paris</div>
-                        <div class="journey-sub" data-i18n="journey_4s">Now</div>
+                        <div class="journey-sub" data-i18n="journey_4s">Bras Droit du CEO</div>
+                    </div>
+                    <div class="journey-line"></div>
+                    <div class="journey-stop active">
+                        <div class="journey-dot"></div>
+                        <div class="journey-city" data-i18n="journey_5">Lille</div>
+                        <div class="journey-sub" data-i18n="journey_5s">IÉSEG · Now</div>
                     </div>
                     <div class="journey-line"></div>
                     <div class="journey-stop upcoming">
                         <div class="journey-dot"></div>
-                        <div class="journey-city" data-i18n="journey_5">Lille</div>
-                        <div class="journey-sub" data-i18n="journey_5s">Soon</div>
+                        <div class="journey-city" data-i18n="journey_6">Strasbourg</div>
+                        <div class="journey-sub" data-i18n="journey_6s">Next</div>
                     </div>
                 </div>
             </div>
@@ -1642,6 +1657,28 @@ display: flex;
         <section class="content-section" id="projects">
             
       <div class="projects-grid">
+        <article class="project-card featured" id="project-typereader">
+          <img class="project-img project-img--wide" src="assets/typereader/tr-1-en.jpg" data-src-en="assets/typereader/tr-1-en.jpg" data-src-fr="assets/typereader/tr-1-fr.jpg" alt="typereader.org on a laptop and a phone" loading="lazy">
+          <div class="project-body">
+            <h3 class="project-title" data-i18n="proj0_title">typereader.org: Learn Languages with Real Books (Founder)</h3>
+            <p class="project-desc" data-i18n="proj0_desc">My own product, built solo since May 2026: a website, an Android app and Chrome/Firefox extensions for learning languages through real books. Tap any word to see its meaning in the sentence, save it, review it with spaced repetition and listen to the audiobook with word-by-word highlighting. About 4,000 people use it each month (1,800 active readers, about 1,000 accounts), all from organic search: 267,000 Google impressions in 3 months. 2,600 books in 5 languages, 1,500 audiobooks, Preply partner.</p>
+            <div class="project-links">
+              <a class="project-link" href="https://typereader.org" target="_blank" rel="noopener" data-i18n="proj_website">Website</a>
+              <a class="project-link" href="https://play.google.com/store/apps/details?id=org.typereader.app" target="_blank" rel="noopener">Google Play</a>
+              <a class="project-link" href="https://chromewebstore.google.com/detail/typereader/hjafgegajakkhmnfficiaalamagffiaf" target="_blank" rel="noopener">Chrome</a>
+              <a class="project-link" href="https://addons.mozilla.org/firefox/addon/typereader/" target="_blank" rel="noopener">Firefox</a>
+              <a class="project-link" href="https://www.linkedin.com/feed/update/urn:li:activity:7530725012413218818/" target="_blank" rel="noopener" data-i18n="proj_post">LinkedIn post</a>
+            </div>
+            <div class="photo-strip" id="strip-typereader">
+                <div class="photo-card"><img src="assets/typereader/tr-2-en.jpg" data-src-en="assets/typereader/tr-2-en.jpg" data-src-fr="assets/typereader/tr-2-fr.jpg" alt="typereader home, word card and audiobook on three phones" loading="lazy"></div>
+                <div class="photo-card"><img src="assets/typereader/tr-3-en.jpg" data-src-en="assets/typereader/tr-3-en.jpg" data-src-fr="assets/typereader/tr-3-fr.jpg" alt="typereader book catalogue and audiobooks" loading="lazy"></div>
+                <div class="photo-card"><img src="assets/typereader/tr-4-en.jpg" data-src-en="assets/typereader/tr-4-en.jpg" data-src-fr="assets/typereader/tr-4-fr.jpg" alt="typereader reader with a word translation on a laptop" loading="lazy"></div>
+                <div class="photo-card"><img src="assets/typereader/tr-5-en.jpg" data-src-en="assets/typereader/tr-5-en.jpg" data-src-fr="assets/typereader/tr-5-fr.jpg" alt="Google Search impressions for typereader, July to November 2026" loading="lazy"></div>
+                <div class="photo-card"><img src="assets/typereader/tr-6-en.jpg" data-src-en="assets/typereader/tr-6-en.jpg" data-src-fr="assets/typereader/tr-6-fr.jpg" alt="typereader dictionary with the Preply partner banner" loading="lazy"></div>
+            </div>
+          </div>
+        </article>
+
         <article class="project-card featured">
   <img class="project-img" src="assets/picture5.png" alt="(Re)Bonjour project preview">
   <div class="project-body">
@@ -1834,6 +1871,9 @@ display: flex;
         edu_extra_desc:  `<li><a class="cert-link" href="assets/Yandex.pdf" target="_blank" rel="noopener">Yandex Practicum — Marketplace Manager (256h)</a></li><li><a class="cert-link" href="assets/Google.pdf" target="_blank" rel="noopener">Google Professional Certificate — Digital Marketing & E-commerce</a></li><li><a class="cert-link" href="assets/IELTS.pdf" target="_blank" rel="noopener">IELTS Certificate (PDF)</a></li>`,
         skills_title:    '>>> SKILLS',
         proj_title:      '>>> PROJECTS',
+        proj0_title:     `typereader.org: Learn Languages with Real Books (Founder)`,
+        proj0_desc:      `My own product, built solo since May 2026: a website, an Android app and Chrome/Firefox extensions for learning languages through real books. Tap any word to see its meaning in the sentence, save it, review it with spaced repetition and listen to the audiobook with word-by-word highlighting. About 4,000 people use it each month (1,800 active readers, about 1,000 accounts), all from organic search: 267,000 Google impressions in 3 months. 2,600 books in 5 languages, 1,500 audiobooks, Preply partner.`,
+        proj_post:       `LinkedIn post`,
         proj1_title:     '(Re)Bonjour — Capstone Project',
         proj1_desc:      'University capstone project where I supported startup Opack in developing and planning its B2B market entry strategy. Worked on marketing research and business improvement for Rebonjour — a recyclable packaging solution.',
         proj2_title:     'Fuh — Mental AI Assistant',
@@ -1847,7 +1887,8 @@ display: flex;
         journey_2: 'Moscow',  journey_2s: 'Bachelor · Internship',
         journey_3: 'Bordeaux',journey_3s: "Master's",
         journey_4: 'Paris',   journey_4s: 'Bras Droit du CEO',
-        journey_5: 'Lille',   journey_5s: 'MSc · Soon',
+        journey_5: 'Lille',   journey_5s: 'IÉSEG · Now',
+        journey_6: 'Strasbourg', journey_6s: 'Next',
         footer_copy:     '© 2026 Maksim Shmelev. All rights reserved.',
       },
       fr: {
@@ -1882,6 +1923,9 @@ display: flex;
         edu_extra_desc:  `<li><a class="cert-link" href="assets/Yandex.pdf" target="_blank" rel="noopener">Yandex Practicum — Gestionnaire Marketplace (256h)</a></li><li><a class="cert-link" href="assets/Google.pdf" target="_blank" rel="noopener">Certificat Professionnel Google — Marketing Digital & E-commerce</a></li><li><a class="cert-link" href="assets/IELTS.pdf" target="_blank" rel="noopener">Certificat IELTS (PDF)</a></li>`,
         skills_title:    '>>> COMPÉTENCES',
         proj_title:      '>>> PROJETS',
+        proj0_title:     `typereader.org : apprendre les langues avec de vrais livres (Fondateur)`,
+        proj0_desc:      `Mon propre produit, développé seul depuis mai 2026 : un site, une application Android et des extensions Chrome et Firefox pour apprendre les langues en lisant de vrais livres. On touche un mot pour voir son sens dans la phrase, on l’enregistre, on le révise en répétition espacée et on écoute le livre audio surligné mot à mot. Environ 4 000 utilisateurs par mois (1 800 lecteurs actifs, environ 1 000 comptes), 100 % issus de la recherche organique : 267 000 impressions Google en 3 mois. 2 600 livres en 5 langues, 1 500 livres audio, partenaire de Preply.`,
+        proj_post:       `Post LinkedIn`,
         proj1_title:     '(Re)Bonjour — Projet Capstone',
         proj1_desc:      'Projet de fin d\'études où j\'ai accompagné la startup Opack dans le développement de sa stratégie d\'entrée sur le marché B2B. Travail sur la recherche marketing et l\'amélioration business pour Rebonjour — une solution d\'emballage recyclable.',
         proj2_title:     'Fuh — Assistant IA Bien-être',
@@ -1895,7 +1939,8 @@ display: flex;
         journey_2: 'Moscou',  journey_2s: 'Licence · Stage',
         journey_3: 'Bordeaux',journey_3s: 'Master',
         journey_4: 'Paris',   journey_4s: 'Bras Droit du CEO',
-        journey_5: 'Lille',   journey_5s: 'MSc · Bientôt',
+        journey_5: 'Lille',   journey_5s: 'IÉSEG · Maintenant',
+        journey_6: 'Strasbourg', journey_6s: 'Prochainement',
         footer_copy:     '© 2026 Maksim Shmelev. Tous droits réservés.',
       },
       ru: {
@@ -1930,6 +1975,9 @@ display: flex;
         edu_extra_desc:  `<li><a class="cert-link" href="assets/Yandex.pdf" target="_blank" rel="noopener">Яндекс Практикум — Менеджер маркетплейсов (256ч)</a></li><li><a class="cert-link" href="assets/Google.pdf" target="_blank" rel="noopener">Профессиональный сертификат Google — Цифровой маркетинг и E-commerce</a></li><li><a class="cert-link" href="assets/IELTS.pdf" target="_blank" rel="noopener">Сертификат IELTS (PDF)</a></li>`,
         skills_title:    '>>> НАВЫКИ',
         proj_title:      '>>> ПРОЕКТЫ',
+        proj0_title:     `typereader.org: языки по настоящим книгам (основатель)`,
+        proj0_desc:      `Мой собственный продукт, делаю один с мая 2026: сайт, приложение для Android и расширения для Chrome и Firefox, где язык учат по настоящим книгам. Нажимаешь на слово и видишь его значение в предложении, сохраняешь, повторяешь по интервальным повторениям и слушаешь аудиокнигу с подсветкой слов. Около 4 000 человек в месяц (1 800 активных читателей, около 1 000 аккаунтов), весь трафик из поиска: 267 000 показов в Google за 3 месяца. 2 600 книг на 5 языках, 1 500 аудиокниг, партнёр Preply.`,
+        proj_post:       `Пост в LinkedIn`,
         proj1_title:     '(Re)Bonjour — Дипломный проект',
         proj1_desc:      'Дипломный проект, в котором я помогал стартапу Opack разработать стратегию выхода на B2B-рынок. Работа над маркетинговым исследованием и улучшением бизнеса для Rebonjour — решения по переработке упаковки.',
         proj2_title:     'Fuh — ИИ-ассистент для ментального здоровья',
@@ -1943,7 +1991,8 @@ display: flex;
         journey_2: 'Москва',  journey_2s: 'Бакалавр · Стажировка',
         journey_3: 'Бордо',   journey_3s: 'Магистратура',
         journey_4: 'Париж',   journey_4s: 'Bras Droit du CEO',
-        journey_5: 'Лилль',   journey_5s: 'MSc · Скоро',
+        journey_5: 'Лилль',   journey_5s: 'IÉSEG · Сейчас',
+        journey_6: 'Страсбург', journey_6s: 'Скоро',
         footer_copy: '© 2026 Максим Шмелев. Все права защищены.',
       }
     };
@@ -1959,6 +2008,12 @@ display: flex;
         const key = el.getAttribute('data-i18n');
         if (TRANSLATIONS[lang][key] !== undefined)
           el.innerHTML = TRANSLATIONS[lang][key];
+      });
+
+      // Language-specific images (typereader mockups)
+      document.querySelectorAll('img[data-src-en]').forEach(img => {
+        const src = img.getAttribute('data-src-' + lang) || img.getAttribute('data-src-en');
+        if (img.getAttribute('src') !== src) img.setAttribute('src', src);
       });
 
       // Update buttons
